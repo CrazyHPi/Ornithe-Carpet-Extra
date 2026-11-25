@@ -7,6 +7,7 @@
     "rules.allowNetherWater.DimensionMixin",
     "rules.antiSpamDisabled.ServerPlayNetworkHandlerMixin",
     "rules.betterTimeCommand.TimeCommandMixin",
+    "rules.commandBlockOutputToConsole.CommandManagerMixin",
     "rules.creativeOpenContainerNoCheck.ChestBlockMixin",
     "rules.creativeOpenContainerNoCheck.EnderChestBlockMixin",
     "rules.creativeOpenContainerNoCheck.ShulkerBoxBlockMixin",

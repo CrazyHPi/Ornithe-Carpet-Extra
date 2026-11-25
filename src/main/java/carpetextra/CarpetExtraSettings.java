@@ -53,6 +53,12 @@ public class CarpetExtraSettings {
     )
     public static String xpCounter = "off";
 
+    @Rule(
+            desc = "Whether send command block's output to console",
+            categories = {CREATIVE}
+    )
+    public static boolean commandBlockOutputToConsole = true;
+
     // ==== COMMANDS ==== //
 
     @Rule(
